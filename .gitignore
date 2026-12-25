@@ -1,0 +1,19 @@
+node_modules
+.next
+.env
+.env.*
+!.env.example
+.data
+*.log
+.DS_Store
+next-env.d.ts
+*.tsbuildinfo
+# private material never belongs in git
+/private
+*.zip
+
+# Finished books hold private messages.
+/books/
+
+# A login for the local copy only.
+/scripts/dev/test-account.json

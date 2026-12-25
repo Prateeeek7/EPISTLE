@@ -1,0 +1,5 @@
+packages:
+  - apps/*
+  - packages/*
+  - scripts
+onlyBuiltDependencies: [esbuild, sharp, msgpackr-extract, onnxruntime-node, protobufjs]

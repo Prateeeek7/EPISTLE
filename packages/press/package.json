@@ -1,0 +1,3 @@
+{ "name": "@epistle/press", "version": "0.1.0", "private": true, "type": "module",
+  "exports": { ".": "./src/index.ts", "./motifs": "./src/motifs.ts" },
+  "dependencies": { "@epistle/domain": "workspace:*", "@myriaddreamin/typst-ts-node-compiler": "^0.7.0", "pdf-lib": "^1.17.1", "jszip": "^3.10.1", "sharp": "^0.34.0" } }

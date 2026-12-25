@@ -1,0 +1,23 @@
+{
+  "name": "epistle",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.14.0",
+  "engines": { "node": ">=20.19" },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "services": "docker compose up -d --wait",
+    "migrate": "pnpm --filter @epistle/server migrate",
+    "dev": "pnpm --parallel --filter @epistle/web --filter @epistle/worker dev",
+    "build": "pnpm --filter @epistle/web build",
+    "start": "pnpm --parallel --filter @epistle/web --filter @epistle/worker start",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit && pnpm --filter @epistle/web typecheck"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "tsx": "^4.20.0",
+    "typescript": "~5.9.0",
+    "vitest": "^3.2.0"
+  }
+}

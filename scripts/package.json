@@ -1,0 +1,1 @@
+{ "name": "@epistle/scripts", "private": true, "type": "module", "dependencies": { "@epistle/domain": "workspace:*", "@epistle/press": "workspace:*", "drizzle-orm": "^0.45.0", "@epistle/ai": "workspace:*", "@epistle/server": "workspace:*", "@epistle/story": "workspace:*", "@epistle/whatsapp": "workspace:*" } }

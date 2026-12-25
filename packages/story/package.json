@@ -1,0 +1,3 @@
+{ "name": "@epistle/story", "version": "0.1.0", "private": true, "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "dependencies": { "@epistle/domain": "workspace:*", "@epistle/ai": "workspace:*", "@epistle/press": "workspace:*", "@epistle/whatsapp": "workspace:*", "@epistle/server": "workspace:*", "@huggingface/transformers": "^3.7.0", "drizzle-orm": "^0.45.0", "zod": "^4.1.0" } }
